@@ -2,6 +2,12 @@
 
 Les versions les plus récentes en premier. Chaque version indique le commit de la branche `beta` de Cornelius qu'elle contient.
 
+## 0.5.0-beta.5e0d4c3 · 2026-12-07
+
+### Changé
+
+- Cornelius au commit [`5e0d4c3`](https://github.com/lfpoulain/Cornelius/commit/5e0d4c309b16b004e0a282d8c79a254427290dea) (`beta`) : [changements depuis la bêta précédente](https://github.com/lfpoulain/Cornelius/compare/90d9c4a6d089b4ce009380df6950801caccea94c...5e0d4c309b16b004e0a282d8c79a254427290dea).
+
 ## 0.4.1-beta.90d9c4a · 2026-11-26
 
 ### Changé
