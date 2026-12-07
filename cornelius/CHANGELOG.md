@@ -2,6 +2,13 @@
 
 Les versions les plus récentes en premier. Chaque version indique le commit de Cornelius qu'elle contient.
 
+## 0.5.0 · 2026-12-07
+
+### Changé
+
+- Cornelius [0.5.0](https://github.com/lfpoulain/Cornelius/releases/tag/v0.5.0) (commit `5e0d4c3`) : les nouveautés sont dans ses notes de version.
+- cornelius-modules au commit [`6caec14`](https://github.com/lfpoulain/cornelius-modules/commit/6caec14222ee3f72ac78ba454dac6ad4b6396687).
+
 ## 0.4.1 · 2026-11-25
 
 ### Changé
