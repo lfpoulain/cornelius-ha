@@ -60,6 +60,8 @@ RUN npm ci --no-audit --no-fund \
 
 # Perception : mêmes étapes que l'installateur Linux, sur le processeur. Le modèle de vision
 # n'est pas inclus : l'administration le télécharge à la demande, dans /data.
+# La reconnaissance de la voix (sherpa-onnx et le modèle CAM++) suit dès que le commit de
+# Cornelius la contient : le même Dockerfile sert la version stable et la bêta.
 COPY --from=uv /uv /usr/local/bin/uv
 ENV UV_PYTHON_INSTALL_DIR=/opt/python \
     UV_NO_CACHE=1
@@ -71,6 +73,10 @@ RUN uv python install "${PYTHON_VERSION}" \
   && pip --no-deps openwakeword==0.6.0 \
   && .venv/bin/python perception/install_wake_features.py \
   && .venv/bin/python perception/download_models.py --no-vision \
+  && if [ -f perception/requirements-voice.txt ]; then \
+       pip -r perception/requirements-voice.txt \
+       && .venv/bin/python perception/download_models.py --voice; \
+     fi \
   && rm -rf /root/.cache
 
 # Tout ce qui doit durer vit dans /data. Les modèles de l'image y sont recopiés à chaque
