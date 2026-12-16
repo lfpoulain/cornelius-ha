@@ -2,6 +2,13 @@
 
 Les versions les plus récentes en premier. Chaque version indique le commit de la branche `beta` de Cornelius qu'elle contient.
 
+## 0.5.0-beta.7369987 · 2026-12-16
+
+### Changé
+
+- Cornelius au commit [`7369987`](https://github.com/lfpoulain/Cornelius/commit/73699878f85c62f9d812642d50510c835b023d52) (`beta`) : [changements depuis la bêta précédente](https://github.com/lfpoulain/Cornelius/compare/0700a4031d324e939bd3802e02984fa586d777b6...73699878f85c62f9d812642d50510c835b023d52).
+- cornelius-modules au commit [`14a8a4d`](https://github.com/lfpoulain/cornelius-modules/commit/14a8a4d67e23ec2fd57cbb04459d3504b9656905).
+
 ## 0.5.0-beta.0700a40 · 2026-12-15
 
 ### Changé
